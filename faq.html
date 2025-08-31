@@ -3,12 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>FAQ - AskMeUp</title>
+  <title>FAQ - Artly</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="bg-animated"></div>
-  
   <!-- Floating Particles -->
   <div class="particle"></div>
   <div class="particle"></div>
@@ -18,108 +16,135 @@
 
   <header>
     <div class="logo-container">
-      <h1>AskMeUp</h1>
+      <h1>Artly</h1>
     </div>
     <p class="tagline">by Ejaz' Apps</p>
     <nav>
       <a href="index.html">🏠 Home</a>
       <a href="terms.html">📜 Terms</a>
       <a href="privacy.html">🔒 Privacy</a>
-      <a href="data-safety.html">🛡️ Data Safety</a>
-      <a href="cookies.html">🍪 Cookies</a>
       <a href="faq.html" class="active">❓ FAQ</a>
       <a href="licenses.html">⚖️ Licenses</a>
       <a href="attributions.html">🤝 Attributions</a>
     </nav>
   </header>
 
-  <main>
-    <section class="welcome-section">
-      <h2>❓ Frequently Asked Questions</h2>
-      <p>
-        Find answers to common questions about AskMeUp, from getting started to 
-        advanced features and troubleshooting tips.
-      </p>
-    </section>
+  <main class="content-page">
+    <h1>❓ Frequently Asked Questions</h1>
+    <p>
+      Find answers to common questions about Artly, from getting started to 
+      image generation limits and troubleshooting tips.
+    </p>
 
-    <section class="cards">
-      <div class="card">
-        <span class="card-icon">🚀</span>
-        <h3>How do I get started with AskMeUp?</h3>
-        <p>Simply download the app from your app store and sign in using your Google account. Once authenticated, you can immediately start taking quizzes and earning points!</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        How do I get started with Artly?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>Simply download Artly from the app store. No sign-in or account is required. Once installed, you can start generating AI-powered images right away.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">🏆</span>
-        <h3>How does the point system work?</h3>
-        <p>You earn points by correctly answering quiz questions. Points vary based on difficulty and question type. Your total points determine your ranking on the public leaderboard.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        How many images can I generate per day?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>Each user can generate up to <strong>5 images per day</strong>. This limit helps ensure fair usage and keeps the service free for everyone.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">📊</span>
-        <h3>Can I see other players' scores?</h3>
-        <p>Yes! The leaderboard shows all players' rankings, display names, profile photos, and total points. This creates a fun competitive environment for all users.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        What image styles are available?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>Artly supports multiple styles including <em>realistic, anime, artistic, and digital art</em>. You can also choose image quality: draft, standard, high, or ultra.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">🔄</span>
-        <h3>Can I retake quizzes?</h3>
-        <p>Yes. Quizzes can be retaken to improve your score, after all, the goal here is to gain knowledge, the competition with other people is simply an incentivizer.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        Do I need to create an account or log in?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>No. Artly does not require account registration or authentication. You can use the app without sharing any personal details.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">📱</span>
-        <h3>Is AskMeUp available on all devices?</h3>
-        <p>No, currently, AskMeUp is designed to work only on android platforms. Check your device's app store for availability, and visit our website for the latest compatibility information.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        Why am I seeing ads?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>Artly is completely free to use. To support ongoing development and server costs, the app shows occasional ads. This ensures you can keep generating images without paying anything.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">🔐</span>
-        <h3>Why do I need to sign in with Google?</h3>
-        <p>Google Authentication ensures secure access while allowing us to create your profile and track your progress. We only access basic profile information needed for the app.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        Are my generated images saved anywhere?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>No. Generated images are delivered directly to your device. They are not stored on our servers or linked to any account.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">📊</span>
-        <h3>How often is the leaderboard updated?</h3>
-        <p>The leaderboard updates in real-time as players complete quizzes and earn points. Your ranking will reflect your latest performance immediately after finishing quizzes.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        What should I do if image generation fails?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>Check your internet connection and try again. Since Artly relies on Hugging Face API, temporary outages may occasionally affect availability. If the issue persists, restart the app or try later.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">🎯</span>
-        <h3>What types of quizzes are available?</h3>
-        <p>AskMeUp offers various quiz categories and difficulty levels. Content is regularly updated to keep the experience fresh and challenging for players of all skill levels.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        Is Artly available on all devices?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>Currently, Artly is available for Android devices. Support for other platforms may be considered in the future.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">🔧</span>
-        <h3>I'm experiencing technical issues</h3>
-        <p>Try restarting the app, checking your internet connection, and ensuring you have the latest version installed. If problems persist, contact our support team.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        Are there in-app purchases?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>No, at this time Artly does not include in-app purchases. The app is fully free with ads, and every user gets 5 free image generations daily.</p>
       </div>
+    </div>
 
-      <div class="card">
-        <span class="card-icon">📞</span>
-        <h3>How can I contact support?</h3>
-        <p>You can reach our support team through the app's About Us menu, or by visiting our website. We typically respond to inquiries within 12-24 hours.</p>
+    <div class="faq-item">
+      <button class="faq-question">
+        How can I contact support?
+        <span class="faq-icon">▼</span>
+      </button>
+      <div class="faq-answer">
+        <p>You can contact us through the app’s support section or check our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms</a> pages for details. We aim to respond as quickly as possible.</p>
       </div>
-
-      <div class="card">
-        <span class="card-icon">🎮</span>
-        <h3>Are there any in-app purchases?</h3>
-        <p>Information about premium features, if any, can be found in the app. We're committed to keeping the core quiz experience accessible to all users.</p>
-      </div>
-
-      <div class="card">
-        <span class="card-icon">📈</span>
-        <h3>How can I improve my ranking?</h3>
-        <p>Focus on accuracy over speed, practice regularly, explore different quiz categories, and learn from incorrect answers. Consistency is key to climbing the leaderboard!</p>
-      </div>
-    </section>
+    </div>
   </main>
 
   <footer>
-    &copy; 2025 AskMeUp · Built with ❤️ by Ejaz' Apps
+    &copy; 2025 Artly · Built with ❤️ by Ejaz' Apps
   </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑
+  </button>
 
   <script src="script.js"></script>
 </body>

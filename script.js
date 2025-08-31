@@ -2,9 +2,12 @@
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', function (e) {
     e.preventDefault();
-    document.querySelector(this.getAttribute('href')).scrollIntoView({
-      behavior: 'smooth'
-    });
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
   });
 });
 
@@ -62,16 +65,58 @@ document.head.appendChild(style);
 // Create particles periodically
 setInterval(createRandomParticle, 2000);
 
-// Add mouse move effect for header
+// Add mouse move effect for header (fixed to work with Material 3)
 const header = document.querySelector('header');
-header.addEventListener('mousemove', (e) => {
-  const rect = header.getBoundingClientRect();
-  const x = e.clientX - rect.left;
-  const y = e.clientY - rect.top;
-  
-  header.style.background = `radial-gradient(circle at ${x}px ${y}px, rgba(99, 102, 241, 0.1) 0%, rgba(255, 255, 255, 0.05) 50%)`;
-});
+if (header) {
+  header.addEventListener('mousemove', (e) => {
+    const rect = header.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+    
+    // Create a subtle overlay effect instead of replacing background
+    header.style.setProperty('--hover-x', `${x}px`);
+    header.style.setProperty('--hover-y', `${y}px`);
+    header.style.background = `
+      radial-gradient(circle at var(--hover-x, 50%) var(--hover-y, 50%), 
+        rgba(103, 80, 164, 0.05) 0%, 
+        transparent 50%), 
+      var(--md-sys-color-surface-container)
+    `;
+  });
 
-header.addEventListener('mouseleave', () => {
-  header.style.background = 'rgba(255, 255, 255, 0.05)';
+  header.addEventListener('mouseleave', () => {
+    header.style.background = 'var(--md-sys-color-surface-container)';
+  });
+}
+
+// Back to top button functionality
+const backToTopButton = document.querySelector('.back-to-top');
+
+if (backToTopButton) {
+  // Show/hide button based on scroll position
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopButton.classList.add('visible');
+    } else {
+      backToTopButton.classList.remove('visible');
+    }
+  });
+}
+
+// FAQ Accordion functionality
+document.querySelectorAll('.faq-question').forEach(question => {
+  question.addEventListener('click', () => {
+    const faqItem = question.parentElement;
+    const isOpen = faqItem.classList.contains('open');
+    
+    // Close all other FAQ items
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.classList.remove('open');
+    });
+    
+    // Toggle current item
+    if (!isOpen) {
+      faqItem.classList.add('open');
+    }
+  });
 });
